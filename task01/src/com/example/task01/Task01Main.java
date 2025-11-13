@@ -33,12 +33,12 @@ public class Task01Main {
                     int exitValue = process.waitFor();
                     if (exitValue != 0) {
                         System.err.println("Subprocess sdoh :(");
-                        return "Subprocess sdoh :(";
+                        return line;
                     }
                     return line;
                 }
             }
         }
-        return "format.tags.title was not found";
+        return "";
     }
 }
